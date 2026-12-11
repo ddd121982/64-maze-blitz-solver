@@ -1,3 +1,10 @@
+"""Fewest steps from S to E per maze: bidirectional breadth-first search.
+
+Both frontiers expand layer by layer and the smaller frontier goes first,
+so open mazes settle in roughly half the work of a one-sided search.
+Reads /input/<id>.in, writes /output/<id>.out (-1 when unreachable).
+"""
+
 import os
 
 WALL = 35
